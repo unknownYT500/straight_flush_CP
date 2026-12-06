@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Straight Flush CP — Interactive Competitive Programming Notes</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <button id="menuBtn" class="menu-btn" aria-label="Toggle Menu">&#9776;</button>
+      <div id="brandHome" class="brand" title="Back to Dashboard">
+        <span class="brand-badge">SF // CP</span>
+        <span>Straight Flush CP</span>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <span class="search-icon">&#128269;</span>
+      <input id="searchInput" class="search-input" type="search" placeholder="Search notes, formulas, C++ code, CF problems..." autocomplete="off" />
+      <span class="search-kbd">/</span>
+    </div>
+
+    <div class="topbar-meta">
+      <span id="progressPill" class="progress-pill">0 / 106 reviewed</span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-filters" id="filterChips">
+        <button class="filter-chip active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="concept">Concepts</button>
+        <button class="filter-chip" data-filter="problem">Problems</button>
+        <button class="filter-chip" data-filter="cf">Codeforces</button>
+      </div>
+
+      <div id="navHome" class="nav-home active">
+        <span>All Topics Overview</span>
+        <span id="totalBadge" class="folder-count">106</span>
+      </div>
+
+      <div id="sidebarTree"></div>
+    </aside>
+
+    <main id="mainContent" class="main"></main>
+  </div>
+
+  <!-- Data & App Modules (works offline over file://, localhost, and GitHub Pages) -->
+  <script src="js/highlighter.js"></script>
+  <script src="data/cp_notes_data.js"></script>
+  <script src="js/visualizers.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
