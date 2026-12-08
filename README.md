@@ -16,6 +16,7 @@ Dark-themed, zero-fluff interactive Competitive Programming notes website genera
 - **Maths & Combinatorics** (21) — Binary Expo, `nCr mod p`, and `⌊n/i⌋` block calculator
 - **Number Theory** (6) — Sieve, Extended GCD, and Euler `φ(n)` lab
 - **Graphs (CSES + Dinic)** (34) — Dijkstra & DSU interactive sandbox
+- **ICPC Pattern Notes (PDFs)** (`ICPC_Pattern_Notes/`) — 7 dark-themed multi-era PDF guides analyzing ICPC World Finals & Regional patterns across all 4 difficulty tiers (1977–2025)
 
 ## Local Usage
 Open `index.html` directly in any browser or serve statically:
